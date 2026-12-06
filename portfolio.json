@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 2,
+  "personal": {
+    "name": "Amina Yusuf",
+    "title": "Computer Science student",
+    "photoUrl": "",
+    "photoX": 50,
+    "photoY": 50,
+    "photoZoom": 1,
+    "bio": "I'm a third-year Computer Science student who enjoys building small tools that make everyday life a little easier. I'm looking for an internship where I can learn from a kind, curious team.",
+    "email": "amina@example.com",
+    "location": "Nairobi, Kenya",
+    "linkedin": "https://linkedin.com/in/amina-yusuf",
+    "github": "https://github.com/amina-yusuf",
+    "otherLinks": [
+      {
+        "id": "link-dddf2195-f8b1-4e6c-b40c-704324e9c9a1",
+        "label": "Blog",
+        "url": "https://amina.example.com"
+      }
+    ]
+  },
+  "education": [
+    {
+      "id": "education-934b392e-34d5-4ef2-b1e2-ac79c1b45224",
+      "institution": "University of Nairobi",
+      "degree": "BSc Computer Science",
+      "graduationYear": 2026,
+      "description": "Relevant modules: Data Structures, Web Development, Databases."
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill-353095c4-9aaa-4fb4-adb1-35153666fc3b",
+      "name": "TypeScript",
+      "proficiency": "Advanced"
+    },
+    {
+      "id": "skill-cc99b64a-5760-4e17-a7aa-85b96d527d82",
+      "name": "React",
+      "proficiency": "Intermediate"
+    },
+    {
+      "id": "skill-326f7d57-1478-465b-b869-edaadf144145",
+      "name": "Python",
+      "proficiency": "Intermediate"
+    },
+    {
+      "id": "skill-20349a71-2889-4acd-9d3e-b6a6b0df52ec",
+      "name": "Git",
+      "proficiency": "Beginner"
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-99aaec40-bb69-44da-b403-51406f00addf",
+      "title": "Campus events app",
+      "description": "A mobile-friendly web app that lists student events and lets clubs post updates. Built with React and Firebase.",
+      "links": [
+        {
+          "id": "link-ecf5b40a-33ec-45bd-83a3-030531c8341d",
+          "label": "Live demo",
+          "url": "https://campus-events.example.com"
+        },
+        {
+          "id": "link-7bfbbb84-7c8f-48a5-b7e8-6d616f84dc32",
+          "label": "Source",
+          "url": "https://github.com/amina-yusuf/campus-events"
+        }
+      ],
+      "imageUrl": "",
+      "tags": [
+        "React",
+        "Firebase",
+        "TypeScript"
+      ],
+      "startDate": "2025",
+      "endDate": "",
+      "featured": true
+    },
+    {
+      "id": "project-9501619f-5d49-4891-9bfa-e3b25f82a33e",
+      "title": "Study timer",
+      "description": "A tiny focus timer with a Pomodoro mode and simple stats. My first project using TypeScript.",
+      "links": [
+        {
+          "id": "link-dd8de862-fbda-4259-8c24-de36745b1b96",
+          "label": "Source",
+          "url": "https://github.com/amina-yusuf/study-timer"
+        }
+      ],
+      "imageUrl": "",
+      "tags": [
+        "TypeScript",
+        "CSS"
+      ],
+      "startDate": "2024",
+      "endDate": "",
+      "featured": false
+    }
+  ],
+  "visibility": {
+    "hero": true,
+    "about": true,
+    "education": true,
+    "experience": true,
+    "skills": true,
+    "projects": true,
+    "certifications": true,
+    "awards": true,
+    "contact": true
+  },
+  "theme": {
+    "template": "modern",
+    "primaryColor": "#4f46e5",
+    "fontSet": "system",
+    "background": "mesh"
+  },
+  "updatedAt": "2026-12-06T11:21:25.271Z"
+}
